@@ -1,6 +1,6 @@
 {
   "schemaVersion": "sheet-delver-catalog.v1",
-  "generatedAt": 1788808258672,
+  "generatedAt": 1798557626145,
   "publisher": "sheetdelver",
   "modules": {
     "dnd5e": {
@@ -34,6 +34,17 @@
       "tags": [
         "shadowdark",
         "old-school"
+      ]
+    },
+    "coc7": {
+      "moduleId": "coc7",
+      "title": "Call of Cthulhu 7th Edition",
+      "repository": "https://github.com/sheetdelver/sd-coc7",
+      "manifest": "https://github.com/sheetdelver/sd-coc7/releases/latest/download/sheet-delver-manifest.json",
+      "description": "Experimental CoC7 investigator support for SheetDelver",
+      "tags": [
+        "coc7",
+        "experimental"
       ]
     }
   }
